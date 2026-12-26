@@ -1,2 +1,6 @@
 *.dSYM/
 .ycm_extra_conf.pyc
+
+# Programs built by the Makefile
+/2014/*
+!/2014/*.*
