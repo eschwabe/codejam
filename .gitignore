@@ -2,5 +2,7 @@
 .ycm_extra_conf.pyc
 
 # Programs built by the Makefile
-/2014/*
-!/2014/*.*
+/2014/qual-a
+/2014/qual-b
+/2014/qual-c
+/2014/qual-d

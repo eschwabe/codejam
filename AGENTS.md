@@ -15,7 +15,7 @@ make 2014/qual-a     # build one
 
 ## Conventions
 
-- A new solution needs `<year>/<name>.cpp`, an input file named `<year>/<name>-input-small.txt`, and a line in `PROGS` in the `Makefile`.
+- A new solution needs `<year>/<name>.cpp`, an input file named `<year>/<name>-input-small.txt`, and a line in `PROGS` in the `Makefile`. Add the program to `.gitignore` too.
 - Code builds with `-Wall -Werror`. Include every standard header it uses.
 - There are no expected-output files, so `make check` shows only that a program built and exited with 0. Compare the output with the problem statement when changing a solution.
 
