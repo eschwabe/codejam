@@ -26,12 +26,13 @@ check: $(PROGS)
 	@FAILED=0; \
 	for PROG in $(PROGS); do \
 		echo ">> TEST: $${PROG}"; \
-		$${PROG} < $${PROG}-input-small.txt; \
-		if [ $$? != 0 ]; then \
+		EXPECTED="$$(dirname $${PROG})/tests/$$(basename $${PROG})-expected.txt"; \
+		if ACTUAL=$$($${PROG} < $${PROG}-input-small.txt) && \
+				echo "$${ACTUAL}" | diff -u "$${EXPECTED}" -; then \
+			echo "\033[0;32mSuccess\033[0m"; \
+		else \
 			echo "\033[0;31mFailure\033[0m"; \
 			FAILED=1; \
-		else \
-			echo "\033[0;32mSuccess\033[0m"; \
 		fi; \
 	done; \
 	exit $${FAILED}
