@@ -15,11 +15,11 @@ Requires `g++` and `make`.
 
 ```sh
 make            # build every solution
-make check      # build, then run each one on its small input
+make check      # build, then compare each one's output with the expected answers
 2014/qual-a < 2014/qual-a-input-small.txt
 ```
 
-`make check` fails if a solution doesn't build or exits with an error. It doesn't compare the output with expected answers.
+`make check` runs each solution on its small input. It fails if a solution doesn't build, exits with an error, or prints something other than `2014/tests/<name>-expected.txt`.
 
 ## License
 
